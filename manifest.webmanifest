@@ -1,0 +1,22 @@
+{
+  "name": "ICT652 Study Guide",
+  "short_name": "ICT652",
+  "description": "Free ICT652 study guide: simple notes, exam-style questions with answers, flashcards, quizzes and practice papers on computer ethics, privacy, cybercrime and intellectual property.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffd23f",
+  "theme_color": "#ffd23f",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harlequincs.github.io/Let_Study_ICT652/sitemap.xml

@@ -1,0 +1,16 @@
+*{box-sizing:border-box;min-width:0}:root{color-scheme:light;--ink:#20184a}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.65 Nunito,"Trebuchet MS","Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.btn,summary{font-family:Fredoka,"Trebuchet MS","Segoe UI",sans-serif;font-weight:600;line-height:1.15}
+h1{font-size:clamp(30px,5vw,46px);margin:10px 0}h2{font-size:26px;margin:34px 0 10px}h3{font-size:20px;margin:26px 0 8px}
+a{color:#0b4fa0}header{background:var(--w);border-bottom:4px solid var(--ink);padding:22px 0 26px}header a{color:var(--ink)}
+.in{max-width:820px;margin:0 auto;padding:0 20px}p{margin:10px 0}b{font-weight:800}
+.read ul,.read ol{list-style:none;padding:0;counter-reset:c;margin:10px 0}
+.read li{position:relative;padding:12px 16px 12px 54px;border-radius:16px;background:#f3f5fb;background:color-mix(in srgb,var(--w) 20%,#fff);margin:10px 0}
+.read li::before{content:"";position:absolute;left:18px;top:20px;width:18px;height:18px;border-radius:6px;background:var(--w);border:2.5px solid var(--ink)}
+.read ol li{counter-increment:c}.read ol li::before{content:counter(c);left:12px;top:12px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 16px Fredoka,sans-serif}
+.tip{background:#ffd23f;border-radius:16px;padding:12px 18px;margin:18px 0}.warn{background:#ffe3ea;border-radius:16px;padding:12px 18px}.src{color:#5a5480;font-size:15px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}td,th{text-align:left;vertical-align:top;padding:9px;border-bottom:2px solid #cfd3e6}th{background:var(--w)}
+.q{border:3px solid var(--ink);border-radius:20px;padding:16px 20px;margin:18px 0}summary{cursor:pointer;text-decoration:underline;min-height:44px;display:flex;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border:3px solid var(--ink);border-radius:16px;background:#fff;box-shadow:0 5px 0 var(--ink);color:var(--ink);text-decoration:none;font-size:17px}.go{background:#14b8a0}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0}footer{border-top:4px solid var(--ink);margin-top:40px;padding:20px 0 40px;color:#5a5480;font-size:16px}
+:focus-visible{outline:4px solid #ff5d8f;outline-offset:3px}@media(max-width:600px){td,th{padding:8px 6px;font-size:14px}}@media print{.btn,footer{display:none}}
